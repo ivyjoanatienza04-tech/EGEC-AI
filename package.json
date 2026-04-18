@@ -1,0 +1,38 @@
+{
+  "name": "egec-staff-portal",
+  "version": "1.0.0",
+  "description": "Internal HR and operations portal for EGEC staff",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 8000 --directory public",
+    "preview": "cd public && python3 -m http.server 3000",
+    "deploy": "echo 'Ready for Netlify deployment. Drag public/ folder to netlify.com'",
+    "validate": "node scripts/validate-html.js",
+    "optimize": "node scripts/optimize-assets.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/egec/staff-portal"
+  },
+  "keywords": [
+    "hr",
+    "portal",
+    "staff",
+    "egec",
+    "internal",
+    "employee"
+  ],
+  "author": "EGEC IT Department",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "html-validate": "^8.0.0",
+    "imagemin": "^8.0.1",
+    "imagemin-pngquant": "^10.0.0",
+    "imagemin-mozjpeg": "^10.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
